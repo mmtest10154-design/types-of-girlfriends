@@ -1,0 +1,118 @@
+"""Generate the voice-over in several natural (neural) voices and pack them
+into voices.js for the studio page.
+
+    py make_voices.py            # generate missing clips + pack
+    py make_voices.py --force    # regenerate everything
+    py make_voices.py --pack     # only re-pack (after dropping in your own clips)
+
+Your own recordings: put them in voices/Custom/<line key>.mp3 (or .wav) and
+run --pack; "Custom" then shows up as a choice for that role.
+
+Needs:  py -m pip install edge-tts   (uses Microsoft's online neural voices)
+"""
+import asyncio, base64, json, sys
+from pathlib import Path
+
+HERE = Path(__file__).parent
+OUT = HERE / "voices"
+
+# name shown in the picker -> (edge voice id, short description)
+VOICES = {
+    "her": {
+        "Ava":      ("en-US-AvaMultilingualNeural",   "warm, expressive (most natural)"),
+        "Emma":     ("en-US-EmmaMultilingualNeural",  "bright, chatty"),
+        "Jenny":    ("en-US-JennyNeural",             "soft, friendly"),
+        "Michelle": ("en-US-MichelleNeural",          "calm, sweet"),
+        "Ana":      ("en-US-AnaNeural",               "cartoony, cute"),
+    },
+    "him": {
+        "Andrew":   ("en-US-AndrewMultilingualNeural", "warm, natural (most natural)"),
+        "Brian":    ("en-US-BrianMultilingualNeural",  "casual, laid-back"),
+        "Guy":      ("en-US-GuyNeural",                "punchy, expressive"),
+        "Roger":    ("en-US-RogerNeural",              "lively, older"),
+        "Eric":     ("en-US-EricNeural",               "dry, deadpan"),
+    },
+    "narr": {
+        "Christopher": ("en-US-ChristopherNeural", "deep movie-trailer"),
+        "Steffan":     ("en-US-SteffanNeural",     "smooth documentary"),
+        "Aria":        ("en-US-AriaNeural",        "female storyteller"),
+    },
+}
+
+# line key -> (role, text, rate, pitch). Punctuation, ellipses and little words
+# ("mm", "oh", "wait") shape the delivery so it sounds like real people talking.
+LINES = {
+    "e1_her_5min":      ("her",  "Babe! Give me five minutes, I'm almost ready!",   "-2%",  "+2Hz"),
+    "e1_him_sure":      ("him",  "...Sure. Five minutes.",                          "-16%", "-4Hz"),
+    "e1_narr_later":    ("narr", "Five minutes later...",                           "-20%", "-4Hz"),
+    "e1_her_ready":     ("her",  "Okay! I'm ready. How do I look?",                 "-4%",  "+4Hz"),
+    "e1_him_year":      ("him",  "...What year is it?",                             "-20%", "-6Hz"),
+    "e1_her_ten":       ("her",  "Oh, stop it. It was, like, ten minutes.",         "-6%",  "+2Hz"),
+    "e2_him_fries":     ("him",  "Hey, I'm getting fries. You want some?",          "-6%",  "+0Hz"),
+    "e2_her_nothungry": ("her",  "Mm, no thanks. I'm not hungry.",                  "-10%", "+0Hz"),
+    "e2_him_sure":      ("him",  "You sure?",                                       "-8%",  "+0Hz"),
+    "e2_her_good":      ("her",  "Yeah. I'm good.",                                 "-10%", "+0Hz"),
+    "e2_him_babe":      ("him",  "...Babe?",                                        "-18%", "-4Hz"),
+    "e2_her_cold":      ("her",  "Oh, these are kinda cold, by the way.",           "-8%",  "+0Hz"),
+    "e2_him_wow":       ("him",  "Wow.",                                            "-28%", "-8Hz"),
+    "e3_her_notcold":   ("her",  "Mmm, goodnight... I'm not even cold, by the way.", "-14%", "-2Hz"),
+    "e3_him_night":     ("him",  "Night, babe.",                                    "-10%", "+0Hz"),
+    "e3_narr_3am":      ("narr", "Her... at 3 A.M.",                                "-18%", "-4Hz"),
+    "e3_him_legs":      ("him",  "Babe... babe. I can't feel my legs.",             "-14%", "-4Hz"),
+    "e3_her_warm":      ("her",  "Mmm... you're so warm...",                        "-22%", "-4Hz"),
+    "e3_her_steal":     ("her",  "Wait... did you steal the blanket again?",        "-8%",  "+2Hz"),
+    "e3_him_yes":       ("him",  "...Yes. Yes, I did.",                             "-22%", "-8Hz"),
+}
+
+
+async def make_clip(sem, voice_id, text, rate, pitch, path, force):
+    if path.exists() and path.stat().st_size > 1500 and not force:
+        return
+    import edge_tts
+    async with sem:
+        for attempt in range(8):
+            try:
+                tmp = path.with_suffix(".part")
+                await edge_tts.Communicate(text, voice_id, rate=rate, pitch=pitch).save(str(tmp))
+                tmp.replace(path)
+                print("made", path.relative_to(HERE))
+                return
+            except Exception as err:  # network hiccup: retry
+                print("retry", path.name, err)
+                await asyncio.sleep(2 + attempt)
+        raise RuntimeError(f"could not make {path}")
+
+
+async def generate(force):
+    sem = asyncio.Semaphore(6)
+    jobs = []
+    for key, (role, text, rate, pitch) in LINES.items():
+        for name, (vid, _) in VOICES[role].items():
+            d = OUT / name
+            d.mkdir(parents=True, exist_ok=True)
+            jobs.append(make_clip(sem, vid, text, rate, pitch, d / f"{key}.mp3", force))
+    await asyncio.gather(*jobs)
+
+
+def pack():
+    clips, lst = {}, {r: [] for r in VOICES}
+    roles_of = {k: v[0] for k, v in LINES.items()}
+    for d in sorted(p for p in OUT.iterdir() if p.is_dir()):
+        for f in sorted(d.iterdir()):
+            if f.suffix.lower() not in (".mp3", ".wav") or f.stem not in LINES:
+                continue
+            mime = "audio/mpeg" if f.suffix.lower() == ".mp3" else "audio/wav"
+            clips[f"{d.name}/{f.stem}"] = f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode()
+            role = roles_of[f.stem]
+            if d.name not in [v["name"] for v in lst[role]]:
+                desc = VOICES[role].get(d.name, ("", "your recording"))[1]
+                lst[role].append({"name": d.name, "desc": desc})
+    js = "window.VOICE_LIST=" + json.dumps(lst) + ";\nwindow.VOICES=" + json.dumps(clips) + ";\n"
+    (HERE / "voices.js").write_text(js, encoding="utf-8")
+    print(f"packed {len(clips)} clips into voices.js ({len(js)/1e6:.1f} MB)")
+
+
+if __name__ == "__main__":
+    if "--pack" not in sys.argv:
+        asyncio.run(generate("--force" in sys.argv))
+    pack()

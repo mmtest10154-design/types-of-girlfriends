@@ -1,0 +1,22 @@
+# Types of Girlfriends — 3D shorts
+
+Short, vertical (1080×1920, 60 fps) 3D comedy shorts about relatable couple moments with one quietly impossible twist. Starring Theo and Mia.
+
+## Episodes
+
+| # | Episode | Video |
+|---|---|---|
+| 1 | The "give me 5 minutes" one | [gf-01-give-me-5-minutes.mp4](exports/gf-01-give-me-5-minutes.mp4) |
+| 2 | The "I'm not hungry" one | [gf-02-not-hungry.mp4](exports/gf-02-not-hungry.mp4) |
+| 3 | The "I'm not even cold" one | [gf-03-not-even-cold.mp4](exports/gf-03-not-even-cold.mp4) |
+
+Profile pictures: [happy](exports/profile-happy.png) · [annoyed](exports/profile-annoyed.png)
+
+## Make or edit the videos
+
+Open [`gf-shorts-studio.html`](gf-shorts-studio.html) in Chrome or Edge (it needs an internet connection for the 3D engine), pick an episode and press **Record & download** to render an MP4.
+
+- Dialogue and voices: edit `make_voices.py`, then run `py -m pip install edge-tts` and `py make_voices.py --force` to rebuild `voices.js`.
+- Scripts and ideas for more episodes: [`girlfriend-shorts-scripts.md`](girlfriend-shorts-scripts.md).
+
+Voices are generated with Microsoft neural text-to-speech voices; characters, scenes and animation are rendered in the browser with three.js.

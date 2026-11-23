@@ -1,0 +1,107 @@
+# Types of Girlfriends — Shorts Series Bible
+
+**Format:** 9:16 vertical, 10–15 s, one room, two toy-like 3D-ish characters, one big white caption box that changes 2–4 times.
+**The formula:** a *relatable* couple moment → one *quietly impossible* exaggeration that nobody in the scene reacts to → a deadpan caption punchline.
+The joke works best when the impossible thing is treated as completely normal.
+
+**Your characters (original, so the channel is yours):**
+- **Theo** — curly brown hair, green tee, khaki pants. Patient, slowly suffering.
+- **Mia** — long dark hair, yellow sweater, navy pants. Calm, innocent face, chaos follows her.
+
+**Series hook:** a top title pill on every video — `TYPES OF GIRLFRIENDS` + `#N · the "___" one`. Binge-able, easy to say "part 2?".
+
+---
+
+## 🎙️ Voice-over
+Every caption line is spoken in natural neural voices, and the mouths lip-sync to it. Pick voices in the studio with the **Her voice / His voice / Narrator** menus (▶ previews them).
+- Her: Ava, Emma, Jenny, Michelle, Ana · Him: Andrew, Brian, Guy, Roger, Eric · Narrator: Christopher, Steffan, Aria, Andrew.
+- Clips live in `voices/<Voice>/<line>.mp3` and are packed into `voices.js`. To change a line's wording or add voices, edit `make_voices.py` and run `py make_voices.py --force`.
+- To use your own recordings, put them in `voices/Custom/<line key>.mp3`, then run `py make_voices.py --pack`. "Custom" then appears in the menu.
+- Added lines: #2 ends with **Me: "wow."** and #3 adds **Me: "babe... I can't feel my legs"**.
+
+**Theo's mood:** half-lidded "unimpressed" eyes, low flat brows and a red anger mark that appears when he's had enough.
+
+## ✅ Built in the animator (3D, ready to export)
+
+### #1 — The "give me 5 minutes" one (~23 s)
+- **Her (from the other room):** "Babe! Give me five minutes, I'm almost ready!" Theo checks his watch, unimpressed.
+- **Me:** "...Sure. Five minutes."
+- **5 minutes later...** Fast-forward: the clock spins, days and nights pass, the calendar flips years, the plant grows to the ceiling, his beard grows long and grey, and a spider moves into his hand.
+- **Her:** "Okay! I'm ready. How do I look?" He slowly blinks.
+- **Me:** "...What year is it?"
+- **Her:** "Oh, stop it. It was, like, ten minutes."
+
+### #2 — The "I'm not hungry" one (~23 s)
+- **Me:** "Hey, I'm getting fries. You want some?"
+- **Her (on her phone):** "Mm, no thanks. I'm not hungry." / **Me:** "You sure?" / **Her:** "Yeah. I'm good."
+- The fries float out of his box into her mouth one by one while he watches TV.
+- He looks down at the empty box. **Me:** "...Babe?"
+- **Her:** "Oh, these are kinda cold, by the way."
+- **Me:** "Wow."
+
+### #3 — The "I'm not even cold" one (~24 s)
+- **Her (sleepy):** "Mmm, goodnight... I'm not even cold, by the way." / **Me:** "Night, babe."
+- **Her... at 3 A.M.** The blanket slowly slides to her side.
+- **Me (shivering):** "Babe... babe. I can't feel my legs."
+- **Her (asleep):** "Mmm... you're so warm..." The blanket rolls her into a burrito and pulls in his pillow; he freezes into an ice block.
+- Morning. **Her:** "Wait... did you steal the blanket again?"
+- **Me (frozen):** "...Yes. Yes, I did."
+
+---
+
+## 🧠 More scripts (same formula, ready to build next)
+
+**#4 — The "I can hear you from 3 rooms away" one**
+- "Me, whispering in the garage:" → Theo mutters "I'm so hungry" with the door shut.
+- Mia's ears slowly grow big, like satellite dishes, and swivel toward the garage.
+- "Her, from upstairs: 'you just ate'"
+
+**#5 — The "I remember what you said in 2019" one**
+- "Me: I never said that"
+- Mia unzips her tiny purse and pulls out a full filing cabinet, then a projector showing a timestamp.
+- "Her: March 4th, 2019, 6:42pm"
+
+**#6 — The "her bag holds everything" one**
+- "Me: do you have a band-aid?"
+- From a tiny handbag: band-aid, snacks, phone charger, umbrella, a ladder, a small couch.
+- "Her: anything else?"
+
+**#7 — The "just looking" one**
+- "Her: we're just looking"
+- Shopping-mall cutaways: each time the camera returns, there's one more bag, until Theo is a tower of bags with legs.
+- "Her: I didn't even buy anything"
+
+**#8 — The "cold feet in bed" one**
+- "Her: can I put my feet on you?"
+- She touches his leg → frost spreads across his body, penguins appear on the bed.
+- "Me: of course babe 🙂"
+
+**#9 — The "one more episode" one**
+- "Her: one more episode"
+- Same couch, but the lighting cycles, both turn into skeletons, the TV still says "Are you still watching?"
+- "Her: ok last one"
+
+**#10 — The "I'm fine" one**
+- "Me: are you mad?" / "Her: no I'm fine."
+- The room gets darker and darker, a small thundercloud forms over her head, the plant wilts, lightning hits the lamp.
+- "Her: I said I'm FINE"
+
+**#11 — The "parallel parking navigator" one**
+- "Her: you're good, keep going"
+- Car keeps backing up... through the wall, into the ocean, into space.
+- "Her: ok maybe a little to the left"
+
+**#12 — The "can I have a bite" one**
+- "Her: can I have one bite?"
+- She takes a bite of his burger, and the burger is now just a tiny crumb on a plate.
+- "Her: wow it's so small"
+
+---
+
+## 📈 Posting tips
+- **First 1 s matters:** the caption must already be on screen at frame 1 (the animator does this).
+- **Keep it around 15–25 s** with small pauses between lines so the joke breathes; the end frame should cut cleanly back to the start.
+- **Add a trending sound in-app** (TikTok/IG) at low volume under the built-in sound effects, or turn the effects off and use only the trending sound.
+- **Safe zones:** captions sit mid-screen, clear of the TikTok/Reels buttons on the right and at the bottom.
+- **Caption/description template:** `types of girlfriends pt.1 😭 tag her #couplegoals #relatable #girlfriend #funny #animation`
+- **Series cadence:** 1 per day, same title pill, same characters. Number every episode.

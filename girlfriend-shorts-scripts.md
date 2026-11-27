@@ -47,24 +47,31 @@ Every caption line is spoken in natural neural voices, and the mouths lip-sync t
 - Morning. **Her:** "Wait... did you steal the blanket again?"
 - **Me (frozen):** "...Yes. Yes, I did."
 
+### #4 — The "I can hear you from 3 rooms away" one (~24 s)
+- **Narrator:** "Me... three rooms away." Theo opens the fridge in the kitchen and grabs a slice of pizza.
+- **Me (whispering):** "Man... I'm so hungry."
+- The camera slides through the bathroom to the living room, where Mia's ears grow into satellite dishes, scan the house and lock onto the kitchen. She never looks up from her phone.
+- **Her:** "You just ate." / **Me:** "...I didn't even say anything."
+- **Her:** "And close the fridge, babe." He closes it.
+- **Me:** "...How?" Her dish ear twitches.
+
+### #5 — The "I remember what you said in 2019" one (~24 s)
+- **Her:** "Babe, you said you'd do the dishes." A tower of dirty plates reaches toward the ceiling behind them.
+- **Me:** "Babe. I never said that." / **Her:** "Oh, really?"
+- She unzips her tiny purse. A full filing cabinet climbs out and opens the "2019" drawer, then a film projector pops onto it and plays a home video on the wall.
+- **Her:** "March fourth, twenty-nineteen. Six forty-two P.M."
+- **Me, in 2019 (on the tape):** "Yeah, babe, I'll do them tomorrow."
+- **Me:** "...Where's the sponge?" She hands him one from the purse.
+
+### #6 — The "her bag holds everything" one (~24 s)
+- Park bench. Theo gets a paper cut from his newspaper. **Me:** "Ow! ...Babe, do you have a band-aid?"
+- **Her:** "Mm, one sec." Out of her tiny bag fly chips, a water bottle, a charger, a traffic cone, an umbrella, a floor lamp, a ladder, a potted plant and a whole couch.
+- **Her:** "Here you go!" (the band-aid)
+- **Me:** "...Babe, how big is that bag?" / **Her:** "It's a normal bag." A cat peeks out of the bag.
+
 ---
 
 ## 🧠 More scripts (same formula, ready to build next)
-
-**#4 — The "I can hear you from 3 rooms away" one**
-- "Me, whispering in the garage:" → Theo mutters "I'm so hungry" with the door shut.
-- Mia's ears slowly grow big, like satellite dishes, and swivel toward the garage.
-- "Her, from upstairs: 'you just ate'"
-
-**#5 — The "I remember what you said in 2019" one**
-- "Me: I never said that"
-- Mia unzips her tiny purse and pulls out a full filing cabinet, then a projector showing a timestamp.
-- "Her: March 4th, 2019, 6:42pm"
-
-**#6 — The "her bag holds everything" one**
-- "Me: do you have a band-aid?"
-- From a tiny handbag: band-aid, snacks, phone charger, umbrella, a ladder, a small couch.
-- "Her: anything else?"
 
 **#7 — The "just looking" one**
 - "Her: we're just looking"

@@ -1,0 +1,230 @@
+# Buffer posts: Types of Girlfriends (Theo & Mia)
+
+Copy each block into your **new** Buffer account. The first project's Buffer account isn't touched.
+
+## How to schedule each video (about 5 minutes)
+
+1. Download the video from its link below (open it, then right-click and choose **Save video as…**).
+2. In Buffer, click **Create post** and tick your TikTok, Instagram and YouTube channels.
+3. Upload the MP4 once, then click **Customize for each network** and paste the text for each platform.
+4. Platform settings:
+   - **Instagram:** choose **Reel** and turn on **Also share to feed**.
+   - **YouTube:** paste the title, set the category to **Comedy**, and choose **Not made for kids**.
+   - **TikTok:** turn on the **AI-generated content** label, since the voices are AI text-to-speech.
+5. Choose the date and time from the schedule below, then click **Schedule post**.
+
+## Schedule
+
+| # | Video | Date | Time (your local time) |
+|---|---|---|---|
+| 1 | Give me 5 minutes | Wed 25 Nov 2026 | 6:00 pm |
+| 2 | I'm not hungry | Fri 27 Nov 2026 | 6:00 pm |
+| 3 | I'm not even cold | Mon 30 Nov 2026 | 6:00 pm |
+| 4 | 3 rooms away | Wed 2 Dec 2026 | 6:00 pm |
+| 5 | March 4th, 2019 | Fri 4 Dec 2026 | 6:00 pm |
+| 6 | Her bag holds everything | Mon 7 Dec 2026 | 6:00 pm |
+
+Early evening is when short-form comedy usually gets the most views. Posting every 2–3 days gives each video time to be picked up before the next one goes out.
+
+---
+
+## Episode 1: "Give me 5 minutes"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-01-give-me-5-minutes.mp4
+
+**TikTok**
+```
+"5 minutes" 💀 he aged a whole decade #typesofgirlfriends #couplecomedy #relationshiphumor #boyfriendproblems #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "give me 5 minutes" one ⏳
+
+Tag the person who's "almost ready" 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #boyfriendproblems #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  She Said 5 Minutes… 💀 #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 1: the "give me 5 minutes" one. Theo waited. And waited.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 2: "I'm not hungry"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-02-not-hungry.mp4
+
+**TikTok**
+```
+"I'm not hungry" … then where did my fries go 🍟 #typesofgirlfriends #couplecomedy #notHungry #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "I'm not hungry" one 🍟
+
+Order your own fries. Trust me.
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #foodie #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "I'm Not Hungry" 🍟 (she was hungry) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 2: the "I'm not hungry" one. RIP Theo's fries.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 3: "I'm not even cold"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-03-not-even-cold.mp4
+
+**TikTok**
+```
+"I'm not even cold" ❄️ 3am blanket heist #typesofgirlfriends #couplecomedy #blankethog #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "I'm not even cold" one ❄️🌯
+
+Who's the blanket thief in your relationship? 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #blankethog #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "I'm Not Even Cold" ❄️ (3am blanket theft) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 3: the "I'm not even cold" one. He woke up frozen. She woke up a burrito.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 4: "I can hear you from 3 rooms away"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-04-three-rooms-away.mp4
+
+**TikTok**
+```
+whispered it 3 rooms away. she still heard 📡 #typesofgirlfriends #couplecomedy #relationshiphumor #girlfriendlogic #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "I can hear you from 3 rooms away" one 📡
+
+She heard the fridge open. From the couch. 👀
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  She Heard Me From 3 Rooms Away 📡 #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 4: the "I can hear you from 3 rooms away" one. Theo whispered. Mia's ears did the rest.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 5: "I remember what you said in 2019"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-05-march-4th-2019.mp4
+
+**TikTok**
+```
+"I never said that" … she has receipts from 2019 📁 #typesofgirlfriends #couplecomedy #shesgotreceipts #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "I remember what you said in 2019" one 📁🎞️
+
+Never argue with someone who keeps a filing cabinet in her purse.
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "I Never Said That" (She Had Receipts From 2019) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 5: the "I remember what you said in 2019" one. March 4th, 6:42 PM. The dishes are still waiting.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 6: "Her bag holds everything"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-06-her-bag.mp4
+
+**TikTok**
+```
+asked for a band-aid. got a couch 🛋️ #typesofgirlfriends #couplecomedy #herbag #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "her bag holds everything" one 👜
+
+"It's a normal bag." Tag the friend with the bottomless bag 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  Her Bag Holds EVERYTHING 👜 #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 6: the "her bag holds everything" one. He needed a band-aid. She brought a whole couch.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Profile setup
+
+- **Name:** Theo & Mia, with the handle @theoandmia (or the closest one that's free on each platform)
+- **Profile picture:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/profile-picture.png
+- **Bio:**
+  ```
+  Types of girlfriends, in 3D 🎬 New episode every few days. He's tired. She's "almost ready."
+  ```

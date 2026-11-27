@@ -62,6 +62,23 @@ LINES = {
     "e3_her_warm":      ("her",  "Mmm... you're so warm...",                        "-22%", "-4Hz"),
     "e3_her_steal":     ("her",  "Wait... did you steal the blanket again?",        "-8%",  "+2Hz"),
     "e3_him_yes":       ("him",  "...Yes. Yes, I did.",                             "-22%", "-8Hz"),
+    "e4_narr_rooms":    ("narr", "Me... three rooms away.",                         "-16%", "-4Hz"),
+    "e4_him_hungry":    ("him",  "Man... I'm so hungry.",                           "-20%", "-6Hz"),
+    "e4_her_ate":       ("her",  "You just ate.",                                   "-8%",  "+0Hz"),
+    "e4_him_what":      ("him",  "...I didn't even say anything.",                  "-12%", "-4Hz"),
+    "e4_her_fridge":    ("her",  "And close the fridge, babe.",                     "-6%",  "+0Hz"),
+    "e4_him_how":       ("him",  "...How?",                                         "-20%", "-6Hz"),
+    "e5_her_dishes":    ("her",  "Babe, you said you'd do the dishes.",             "-6%",  "+2Hz"),
+    "e5_him_never":     ("him",  "Babe. I never said that.",                        "-8%",  "+0Hz"),
+    "e5_her_really":    ("her",  "Oh, really?",                                     "-14%", "+0Hz"),
+    "e5_her_date":      ("her",  "March fourth, twenty-nineteen. Six forty-two P.M.", "-10%", "+0Hz"),
+    "e5_him_tomorrow":  ("him",  "Yeah, babe, I'll do them tomorrow.",              "-4%",  "+4Hz"),
+    "e5_him_sponge":    ("him",  "...Where's the sponge?",                          "-18%", "-6Hz"),
+    "e6_him_bandaid":   ("him",  "Ow! ...Babe, do you have a band-aid?",            "-6%",  "+0Hz"),
+    "e6_her_sec":       ("her",  "Mm, one sec.",                                    "-10%", "+0Hz"),
+    "e6_her_here":      ("her",  "Here you go!",                                    "-4%",  "+3Hz"),
+    "e6_him_big":       ("him",  "...Babe, how big is that bag?",                   "-14%", "-4Hz"),
+    "e6_her_normal":    ("her",  "It's a normal bag.",                              "-8%",  "+0Hz"),
 }
 
 

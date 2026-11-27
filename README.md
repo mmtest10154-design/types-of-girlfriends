@@ -9,8 +9,11 @@ Short, vertical (1080×1920, 60 fps) 3D comedy shorts about relatable couple mom
 | 1 | The "give me 5 minutes" one | [gf-01-give-me-5-minutes.mp4](exports/gf-01-give-me-5-minutes.mp4) |
 | 2 | The "I'm not hungry" one | [gf-02-not-hungry.mp4](exports/gf-02-not-hungry.mp4) |
 | 3 | The "I'm not even cold" one | [gf-03-not-even-cold.mp4](exports/gf-03-not-even-cold.mp4) |
+| 4 | The "I can hear you from 3 rooms away" one | [gf-04-three-rooms-away.mp4](exports/gf-04-three-rooms-away.mp4) |
+| 5 | The "I remember what you said in 2019" one | [gf-05-march-4th-2019.mp4](exports/gf-05-march-4th-2019.mp4) |
+| 6 | The "her bag holds everything" one | [gf-06-her-bag.mp4](exports/gf-06-her-bag.mp4) |
 
-Profile pictures: [happy](exports/profile-happy.png) · [annoyed](exports/profile-annoyed.png)
+Profile pictures: [channel avatar](exports/profile-picture.png) · [happy](exports/profile-happy.png) · [annoyed](exports/profile-annoyed.png)
 
 ## Make or edit the videos
 

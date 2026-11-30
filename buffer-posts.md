@@ -23,6 +23,9 @@ Copy each block into your **new** Buffer account. The first project's Buffer acc
 | 4 | 3 rooms away | Wed 2 Dec 2026 | 6:00 pm |
 | 5 | March 4th, 2019 | Fri 4 Dec 2026 | 6:00 pm |
 | 6 | Her bag holds everything | Mon 7 Dec 2026 | 6:00 pm |
+| 7 | Just looking | Wed 9 Dec 2026 | 6:00 pm |
+| 8 | Cold feet | Fri 11 Dec 2026 | 6:00 pm |
+| 9 | One more episode | Mon 14 Dec 2026 | 6:00 pm |
 
 Early evening is when short-form comedy usually gets the most views. Posting every 2–3 days gives each video time to be picked up before the next one goes out.
 
@@ -214,6 +217,102 @@ Types of girlfriends: the "her bag holds everything" one 👜
 - Description:
   ```
   Types of girlfriends, part 6: the "her bag holds everything" one. He needed a band-aid. She brought a whole couch.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 7: "Just looking"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-07-just-looking.mp4
+
+**TikTok**
+```
+"we're just looking" … I became a tower of bags 🛍️ #typesofgirlfriends #couplecomedy #justlooking #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "just looking" one 🛍️
+
+"I didn't even buy anything." Tag your shopping partner 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #shopping #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "We're Just Looking" 🛍️ (10 minutes later…) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 7: the "just looking" one. Ten minutes, tops. Forty-six bags later.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 8: "Cold feet"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-08-cold-feet.mp4
+
+**TikTok**
+```
+"can I put my feet on you?" … penguins showed up 🐧❄️ #typesofgirlfriends #couplecomedy #coldfeet #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "cold feet" one 🐧❄️
+
+Her feet are -40°. The penguins agree. Who has the ice feet in your relationship? 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "Can I Put My Feet On You?" 🐧❄️ #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 8: the "cold feet" one. Theo said yes. Then it started snowing indoors.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 9: "One more episode"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-09-one-more-episode.mp4
+
+**TikTok**
+```
+"one more episode" … we're skeletons now 💀📺 #typesofgirlfriends #couplecomedy #onemoreepisode #bingewatching #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "one more episode" one 💀📺
+
+"Are you still watching?" … yes. forever. Tag your binge partner 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #netflixandchill #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "One More Episode" 💀 (we became skeletons) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 9: the "one more episode" one. Then bed. Then several decades.
 
   #typesofgirlfriends #couplecomedy #shorts
   ```

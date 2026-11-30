@@ -12,6 +12,9 @@ Short, vertical (1080×1920, 60 fps) 3D comedy shorts about relatable couple mom
 | 4 | The "I can hear you from 3 rooms away" one | [gf-04-three-rooms-away.mp4](exports/gf-04-three-rooms-away.mp4) |
 | 5 | The "I remember what you said in 2019" one | [gf-05-march-4th-2019.mp4](exports/gf-05-march-4th-2019.mp4) |
 | 6 | The "her bag holds everything" one | [gf-06-her-bag.mp4](exports/gf-06-her-bag.mp4) |
+| 7 | The "just looking" one | [gf-07-just-looking.mp4](exports/gf-07-just-looking.mp4) |
+| 8 | The "cold feet" one | [gf-08-cold-feet.mp4](exports/gf-08-cold-feet.mp4) |
+| 9 | The "one more episode" one | [gf-09-one-more-episode.mp4](exports/gf-09-one-more-episode.mp4) |
 
 Profile pictures: [channel avatar](exports/profile-picture.png) · [happy](exports/profile-happy.png) · [annoyed](exports/profile-annoyed.png)
 

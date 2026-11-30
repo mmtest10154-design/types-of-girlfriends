@@ -69,24 +69,29 @@ Every caption line is spoken in natural neural voices, and the mouths lip-sync t
 - **Her:** "Here you go!" (the band-aid)
 - **Me:** "...Babe, how big is that bag?" / **Her:** "It's a normal bag." A cat peeks out of the bag.
 
+### #7 — The "just looking" one (~24 s)
+- Mall, in front of the shop windows. **Her:** "We're just looking, babe. Ten minutes, tops." / **Me:** "...Okay. Just looking."
+- **Narrator:** "Ten minutes later..." Quick cuts, each with a cash-register *ka-ching*: two bags, then an armful, then a tower of bags taller than the shops with only his legs showing.
+- **Her (holding nothing but a coffee):** "See? I didn't even buy anything."
+- **Me (somewhere inside the tower):** "...Babe. I can't see anything."
+- **Her:** "Ooh! One more store." She skips off; the tower wobbles after her.
+
+### #8 — The "cold feet" one (~23 s)
+- In bed at night. **Her:** "Babe... can I put my feet on you?" / **Me:** "Yeah, of course."
+- Her feet touch him: a frost wave rolls across the blanket, he turns pale blue and shivers, it starts snowing indoors, icicles grow on the bed and penguins waddle onto it.
+- **Me:** "...Babe. Why are there penguins?" / **Her (cozy):** "Shh. They're cold too." The penguins nod.
+- One more penguin hops onto his belly. **Me (frozen, forced smile):** "...Of course, babe."
+
+### #9 — The "one more episode" one (~24 s)
+- On the couch. **Her:** "Okay, one more episode. Then bed." / **Me:** "...Fine. One more."
+- **Narrator:** "One more episode later..." Time-lapse: days and nights fly by, the plant grows, pizza boxes pile up, his beard grows, their hair goes gray, cobwebs appear, and they slowly turn into skeletons.
+- **TV:** "Are you still watching?"
+- **Her (skeleton, pressing "Continue watching"):** "...Okay. Last one."
+- **Me (skeleton):** "...Babe. We're skeletons."
+
 ---
 
 ## 🧠 More scripts (same formula, ready to build next)
-
-**#7 — The "just looking" one**
-- "Her: we're just looking"
-- Shopping-mall cutaways: each time the camera returns, there's one more bag, until Theo is a tower of bags with legs.
-- "Her: I didn't even buy anything"
-
-**#8 — The "cold feet in bed" one**
-- "Her: can I put my feet on you?"
-- She touches his leg → frost spreads across his body, penguins appear on the bed.
-- "Me: of course babe 🙂"
-
-**#9 — The "one more episode" one**
-- "Her: one more episode"
-- Same couch, but the lighting cycles, both turn into skeletons, the TV still says "Are you still watching?"
-- "Her: ok last one"
 
 **#10 — The "I'm fine" one**
 - "Me: are you mad?" / "Her: no I'm fine."

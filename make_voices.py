@@ -79,6 +79,23 @@ LINES = {
     "e6_her_here":      ("her",  "Here you go!",                                    "-4%",  "+3Hz"),
     "e6_him_big":       ("him",  "...Babe, how big is that bag?",                   "-14%", "-4Hz"),
     "e6_her_normal":    ("her",  "It's a normal bag.",                              "-8%",  "+0Hz"),
+    "e7_her_looking":   ("her",  "We're just looking, babe. Ten minutes, tops.",    "-4%",  "+2Hz"),
+    "e7_him_ok":        ("him",  "...Okay. Just looking.",                          "-14%", "-4Hz"),
+    "e7_narr_later":    ("narr", "Ten minutes later...",                            "-20%", "-4Hz"),
+    "e7_her_nothing":   ("her",  "See? I didn't even buy anything.",                "-6%",  "+2Hz"),
+    "e7_him_see":       ("him",  "...Babe. I can't see anything.",                  "-14%", "-6Hz"),
+    "e7_her_onemore":   ("her",  "Ooh! One more store.",                            "-2%",  "+4Hz"),
+    "e8_her_feet":      ("her",  "Babe... can I put my feet on you?",               "-12%", "+0Hz"),
+    "e8_him_sure":      ("him",  "Yeah, of course.",                                "-8%",  "+0Hz"),
+    "e8_him_penguins":  ("him",  "...Babe. Why are there penguins?",                "-14%", "-4Hz"),
+    "e8_her_shh":       ("her",  "Shh. They're cold too.",                          "-14%", "-2Hz"),
+    "e8_him_ofcourse":  ("him",  "...Of course, babe.",                             "-22%", "-6Hz"),
+    "e9_her_onemore":   ("her",  "Okay, one more episode. Then bed.",               "-6%",  "+0Hz"),
+    "e9_him_fine":      ("him",  "...Fine. One more.",                              "-14%", "-4Hz"),
+    "e9_narr_later":    ("narr", "One more episode later...",                       "-20%", "-4Hz"),
+    "e9_narr_still":    ("narr", "Are you still watching?",                         "-8%",  "+0Hz"),
+    "e9_her_last":      ("her",  "...Okay. Last one.",                              "-16%", "-4Hz"),
+    "e9_him_skeletons": ("him",  "...Babe. We're skeletons.",                       "-18%", "-6Hz"),
 }
 
 

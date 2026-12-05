@@ -26,6 +26,9 @@ Copy each block into your **new** Buffer account. The first project's Buffer acc
 | 7 | Just looking | Wed 9 Dec 2026 | 6:00 pm |
 | 8 | Cold feet | Fri 11 Dec 2026 | 6:00 pm |
 | 9 | One more episode | Mon 14 Dec 2026 | 6:00 pm |
+| 10 | I'm fine | Wed 16 Dec 2026 | 6:00 pm |
+| 11 | Keep going (parking) | Fri 18 Dec 2026 | 6:00 pm |
+| 12 | Can I have a bite | Mon 21 Dec 2026 | 6:00 pm |
 
 Early evening is when short-form comedy usually gets the most views. Posting every 2–3 days gives each video time to be picked up before the next one goes out.
 
@@ -313,6 +316,102 @@ Types of girlfriends: the "one more episode" one 💀📺
 - Description:
   ```
   Types of girlfriends, part 9: the "one more episode" one. Then bed. Then several decades.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 10: "I'm fine"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-10-im-fine.mp4
+
+**TikTok**
+```
+"no. I'm fine." ⛈️ the lamp did not survive #typesofgirlfriends #couplecomedy #imfine #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "I'm fine" one ⛈️
+
+She's fine. The plant isn't. The lamp isn't. Theo isn't. Tag someone who's "fine" 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "No. I'm Fine." ⛈️ (she was not fine) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 10: the "I'm fine" one. He asked if she was mad. The weather answered.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 11: "Keep going" (parking)
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-11-keep-going.mp4
+
+**TikTok**
+```
+"you're good, keep going" … we're in space now 🚗🌕 #typesofgirlfriends #couplecomedy #parallelparking #relationshiphumor #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "keep going" one 🚗🌊🌕
+
+Through the wall, across the ocean, into orbit. "Ok maybe a little to the left." Tag your parking guide 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #parking #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "You're Good, Keep Going!" 🚗 (we're in space) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 11: the parking guide one. She said keep going. He kept going. All the way to the moon.
+
+  #typesofgirlfriends #couplecomedy #shorts
+  ```
+
+---
+
+## Episode 12: "Can I have a bite"
+
+**Video:** https://mmtest10154-design.github.io/types-of-girlfriends/exports/gf-12-one-bite.mp4
+
+**TikTok**
+```
+"can I have one bite?" … one bite 🍔💀 #typesofgirlfriends #couplecomedy #onebite #foodthief #fyp
+```
+
+**Instagram Reel**
+```
+Types of girlfriends: the "can I have a bite" one 🍔
+
+"Wow, it's so small." It was the biggest burger in town. Tag the bite thief 👇
+
+#typesofgirlfriends #couplegoals #relationshipmemes #couplecomedy #foodie #3danimation #reels
+```
+
+**YouTube Shorts**
+- Title:
+  ```
+  "Can I Have ONE Bite?" 🍔 (the whole burger) #shorts
+  ```
+- Description:
+  ```
+  Types of girlfriends, part 12: the "can I have a bite" one. One bite. One crumb left. Next target: the fries.
 
   #typesofgirlfriends #couplecomedy #shorts
   ```

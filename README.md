@@ -15,6 +15,9 @@ Short, vertical (1080×1920, 60 fps) 3D comedy shorts about relatable couple mom
 | 7 | The "just looking" one | [gf-07-just-looking.mp4](exports/gf-07-just-looking.mp4) |
 | 8 | The "cold feet" one | [gf-08-cold-feet.mp4](exports/gf-08-cold-feet.mp4) |
 | 9 | The "one more episode" one | [gf-09-one-more-episode.mp4](exports/gf-09-one-more-episode.mp4) |
+| 10 | The "I'm fine" one | [gf-10-im-fine.mp4](exports/gf-10-im-fine.mp4) |
+| 11 | The "keep going" (parking) one | [gf-11-keep-going.mp4](exports/gf-11-keep-going.mp4) |
+| 12 | The "can I have a bite" one | [gf-12-one-bite.mp4](exports/gf-12-one-bite.mp4) |
 
 Profile pictures: [channel avatar](exports/profile-picture.png) · [happy](exports/profile-happy.png) · [annoyed](exports/profile-annoyed.png)
 

@@ -89,24 +89,42 @@ Every caption line is spoken in natural neural voices, and the mouths lip-sync t
 - **Her (skeleton, pressing "Continue watching"):** "...Okay. Last one."
 - **Me (skeleton):** "...Babe. We're skeletons."
 
+### #10 — The "I'm fine" one (~24 s)
+- On the couch. Mia sits with her arms crossed, looking away. **Me:** "Babe... are you mad?" / **Her:** "No. I'm fine."
+- **Narrator:** "Her... being fine." The room goes dark, a storm cloud grows over her head and rains on her, the plant on the table wilts, and lightning fries the lamp. She doesn't move.
+- **Me:** "...Are you sure?" / **Her:** "I said... I'm FINE!" The cloud doubles in size and lightning strikes Theo.
+- **Me (sooty, smoking):** "...Great talk, babe."
+
+### #11 — The "keep going" (parking) one (~24 s)
+- Theo reverses his little red convertible into a parking spot while Mia guides him. **Her:** "Okay, back up. You're good, keep going!" / **Me:** "...You sure? I feel like I'm close." / **Her:** "You're fine! Keep going, keep going!"
+- He crashes straight through the brick wall (leaving a car-and-Theo-shaped hole), then the car is backing through the ocean with Mia floating along in a pink swim ring, then it's drifting in space, Mia now in a space helmet. **Her:** "Keep going... keep going..."
+- **Her:** "Okay... maybe a little to the left." / **Me:** "...Babe. We're in space."
+- The car bumps gently into the moon. Mia cheers.
+
+### #12 — The "can I have a bite" one (~24 s)
+- Diner. **Me:** "Finally. The biggest burger in town." / **Her:** "Ooh. Can I have one bite?" / **Me:** "...Fine. One bite."
+- Her head grows to three times its size and swallows the whole burger in one chomp. Only a single crumb is left on the plate.
+- **Her (looking at the crumb):** "Wow. It's so small." / **Me:** "...That was the whole burger."
+- **Her:** "Mm. Can I have a fry?" He hugs his fries to his chest.
+
 ---
 
 ## 🧠 More scripts (same formula, ready to build next)
 
-**#10 — The "I'm fine" one**
-- "Me: are you mad?" / "Her: no I'm fine."
-- The room gets darker and darker, a small thundercloud forms over her head, the plant wilts, lightning hits the lamp.
-- "Her: I said I'm FINE"
+**#13 — The "I'll just borrow your hoodie" one**
+- "Her: can I borrow your hoodie?"
+- Every time he looks away another piece of his clothing is on her, until he's sitting in a towel and she's wearing his whole wardrobe.
+- "Her: it's just more comfy on me"
 
-**#11 — The "parallel parking navigator" one**
-- "Her: you're good, keep going"
-- Car keeps backing up... through the wall, into the ocean, into space.
-- "Her: ok maybe a little to the left"
+**#14 — The "what do you want to eat" one**
+- "Me: what do you want to eat?" / "Her: I don't care, anything."
+- He suggests 20 places, a wheel of restaurants spins, the sun sets and rises.
+- "Her: hmm... not that." He ends up ordering the first one he said.
 
-**#12 — The "can I have a bite" one**
-- "Her: can I have one bite?"
-- She takes a bite of his burger, and the burger is now just a tiny crumb on a plate.
-- "Her: wow it's so small"
+**#15 — The "I'll be quick in the shower" one**
+- "Her: I'll be quick!"
+- The bathroom steam fills the house, then the street, the city turns into a cloud, a weather report covers it on TV.
+- "Her: okay, your turn" (the hot water is gone, an icicle forms on his nose)
 
 ---
 
